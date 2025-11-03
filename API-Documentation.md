@@ -8,19 +8,6 @@ All requests require an API key.
 #### POST /api/v1/signup
 Register user.
 
-**Parameters**
-| Name | Type | Description |
-|------|------|--------------|
-| page | int | Page number (default: 1) |
-
-**Response**
-```json
-{
-  "id": 1,
-  "name": "John Doe"
-}
-
-
 #### GET /api/v1/todos
 Get all todos.
 
